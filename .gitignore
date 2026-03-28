@@ -1,0 +1,33 @@
+﻿# Виртуальное окружение
+.venv/
+venv/
+env/
+ENV/
+
+# Файлы Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Файлы IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Файлы тестов
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Файлы дистрибуции
+dist/
+build/
+*.egg-info/
+
+# Логи и временные файлы
+*.log
+*.tmp
+.DS_Store
